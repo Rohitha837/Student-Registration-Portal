@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Registration Portal</h1>
+        <p>Enter your details below to register</p>
+
+        <form>
+
+            <!-- Personal Details -->
+            <fieldset>
+                <legend>Personal Details</legend>
+
+                <label for="name">Full Name <span>*</span></label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email <span>*</span></label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number <span>*</span></label>
+                <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+                <label for="dob">Date of Birth <span>*</span></label>
+                <input type="date" id="dob" required>
+
+                <label>Gender <span>*</span></label>
+
+                <div>
+                    <input type="radio" name="gender" value="male" required>
+                    Male
+
+                    <input type="radio" name="gender" value="female">
+                    Female
+                </div>
+
+            </fieldset>
+
+
+            <!-- Academic Details -->
+            <fieldset>
+                <legend>Academic Details</legend>
+
+                <label for="course">Course <span>*</span></label>
+
+                <select id="course" required>
+                    <option value="">Select Course</option>
+                    <option>B.Tech</option>
+                    <option>BCA</option>
+                    <option>MCA</option>
+                    <option>B.Sc</option>
+                </select>
+
+                <label for="year">Year / Semester <span>*</span></label>
+
+                <select id="year" required>
+                    <option value="">Select Year</option>
+                    <option>1st Year</option>
+                    <option>2nd Year</option>
+                    <option>3rd Year</option>
+                    <option>4th Year</option>
+                </select>
+
+                <label for="roll">Roll Number <span>*</span></label>
+
+                <input type="text"
+                       id="roll"
+                       placeholder="Enter your roll number"
+                       required>
+
+
+                <!-- Skills -->
+                <label>Technical Skills</label>
+
+                <p class="hint">Select all that apply</p>
+
+                <div class="skills">
+
+                    <label>
+                        <input type="checkbox" name="skills" value="python">
+                        Python
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skills" value="html">
+                        HTML
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skills" value="css">
+                        CSS
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skills" value="javascript">
+                        JavaScript
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skills" value="sql">
+                        SQL
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="skills" value="java">
+                        Java
+                    </label>
+
+                </div>
+
+
+                <!-- Profile Photo -->
+                <label for="photo">Profile Photo</label>
+
+                <input type="file"
+                       id="photo"
+                       accept="image/*">
+
+
+                <!-- About -->
+                <label for="about">About You</label>
+
+                <textarea id="about"
+                          placeholder="Write a short description about yourself"></textarea>
+
+
+                <!-- Address -->
+                <label for="address">Address</label>
+
+                <textarea id="address"
+                          placeholder="Enter your address"></textarea>
+
+            </fieldset>
+
+
+            <!-- Buttons -->
+            <div class="buttons">
+
+                <button type="submit">
+                    Register
+                </button>
+
+                <button type="reset">
+                    Reset
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
